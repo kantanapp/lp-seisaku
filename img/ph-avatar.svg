@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="お客様の写真（サンプル画像）">
+  <rect width="160" height="160" fill="#E3E0D9"/>
+  <circle cx="80" cy="62" r="30" fill="#B9C4C7"/>
+  <path d="M26 150 C26 108 54 92 80 92 C106 92 134 108 134 150 Z" fill="#B9C4C7"/>
+</svg>

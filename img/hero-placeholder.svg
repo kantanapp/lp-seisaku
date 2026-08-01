@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1066" viewBox="0 0 1600 1066" role="img" aria-label="ホームページ・LP制作のイメージ（差し替え用サンプル画像）">
+  <rect width="1600" height="1066" fill="#EDEAE2"/>
+  <!-- ブラウザ枠のモックアップ -->
+  <rect x="360" y="230" width="880" height="600" rx="16" fill="#FFFFFF" stroke="#DED9CE" stroke-width="2"/>
+  <rect x="360" y="230" width="880" height="64" rx="16" fill="#1B4D5C" opacity=".9"/>
+  <rect x="360" y="278" width="880" height="16" fill="#1B4D5C" opacity=".9"/>
+  <g fill="#FFFFFF" opacity=".8">
+    <circle cx="398" cy="262" r="9"/><circle cx="430" cy="262" r="9"/><circle cx="462" cy="262" r="9"/>
+  </g>
+  <!-- 中身のワイヤー -->
+  <g fill="#1B4D5C" opacity=".18">
+    <rect x="408" y="340" width="360" height="44" rx="8"/>
+    <rect x="408" y="404" width="500" height="20" rx="6"/>
+    <rect x="408" y="436" width="440" height="20" rx="6"/>
+    <rect x="408" y="500" width="200" height="56" rx="10"/>
+  </g>
+  <g fill="#DED9CE">
+    <rect x="900" y="340" width="300" height="300" rx="12"/>
+  </g>
+  <g fill="#5C6370" font-family="'Noto Sans JP',sans-serif" text-anchor="middle">
+    <text x="800" y="900" font-size="52" font-weight="700">SAMPLE IMAGE</text>
+    <text x="800" y="956" font-size="30">メインビジュアル（差し替え用）</text>
+  </g>
+</svg>

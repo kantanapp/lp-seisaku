@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="872" viewBox="0 0 1600 872" role="img" aria-label="株式会社genが制作対応する様子のイメージ（差し替え用サンプル画像）">
+  <rect width="1600" height="872" fill="#EDEAE2"/>
+  <rect x="0" y="680" width="1600" height="192" fill="#DED9CE"/>
+  <!-- デスク上のノートPC -->
+  <g fill="#1B4D5C" opacity=".28">
+    <rect x="620" y="360" width="360" height="230" rx="10"/>
+  </g>
+  <rect x="648" y="384" width="304" height="182" rx="6" fill="#FFFFFF" opacity=".7"/>
+  <rect x="560" y="590" width="480" height="26" rx="8" fill="#1B4D5C" opacity=".28"/>
+  <!-- 人物シルエット2 -->
+  <g fill="#1B4D5C" opacity=".22">
+    <circle cx="470" cy="430" r="52"/>
+    <rect x="404" y="500" width="132" height="150" rx="40"/>
+    <circle cx="1140" cy="430" r="52"/>
+    <rect x="1074" y="500" width="132" height="150" rx="40"/>
+  </g>
+  <g fill="#5C6370" font-family="'Noto Sans JP',sans-serif" text-anchor="middle">
+    <text x="800" y="756" font-size="46" font-weight="700">SAMPLE IMAGE</text>
+    <text x="800" y="806" font-size="26">制作対応イメージ（差し替え用）</text>
+  </g>
+</svg>

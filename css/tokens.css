@@ -1,0 +1,53 @@
+/* =========================================================
+   tokens.css  ―  デザインシステム（案件ごとに触るのは色と書体だけ）
+   案件：株式会社gen ホームページ・LP制作LP（参考/サンプル・ダミー）
+   ※余白・文字スケール・角丸は型として固定。ここは毎回いじらない。
+   ========================================================= */
+
+:root {
+  /* ---- color（指定トークン） ---- */
+  --color-bg:          #FCF7F5;   /* ほんのり暖かい白 */
+  --color-surface:     #FFFFFF;
+  --color-text:        #1C1F26;
+  --color-text-muted:  #5C6370;
+  --color-primary:     #E60012;   /* 赤（ブランドアクセント：見出し・帯・アイコン・波形・ボタン） */
+  --color-primary-ink: #FFFFFF;
+  --color-primary-dark:#B00010;   /* 深い赤（フッター用：問い合わせの赤と段差を付ける） */
+  --color-border:      #EFE1DD;   /* 暖色よりの薄いボーダー */
+  --color-cta:         #E60012;   /* ボタン＝赤（アクセントと統一） */
+  --color-cta-ink:     #FFFFFF;
+
+  /* ---- font ---- */
+  --font-display: "Noto Serif JP", serif;
+  --font-body:    "Noto Sans JP", sans-serif;
+
+  /* ---- space（4pxベースの固定スケール） ---- */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  24px;
+  --space-6:  32px;
+  --space-7:  48px;
+  --space-8:  64px;
+  --space-9:  96px;
+  --space-10: 128px;
+
+  /* ---- size（clamp でSP→PCを1本化。最小=SP / 最大=PC） ---- */
+  --size-display: clamp(2rem,    5vw + 1rem,    3.5rem);   /* FV見出し */
+  --size-h1:      clamp(1.75rem, 4vw + 0.5rem,  2.75rem);
+  --size-h2:      clamp(1.5rem,  3vw + 0.5rem,  2.25rem);  /* セクション見出し */
+  --size-h3:      clamp(1.25rem, 1.5vw + 0.7rem, 1.5rem);
+  --size-lead:    clamp(1rem,    1vw + 0.75rem, 1.25rem);  /* リード文 */
+  --size-body:    1rem;
+  --size-small:   0.875rem;
+
+  /* ---- radius ---- */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* ---- 補助（レイアウト） ---- */
+  --container: 1120px;   /* コンテンツ最大幅 */
+  --shadow:    0 1px 2px rgba(28,31,38,.04), 0 8px 24px rgba(28,31,38,.06);
+}

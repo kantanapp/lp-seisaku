@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="株式会社genオフィスイメージ（サンプル画像）">
+  <rect width="1200" height="800" fill="#EDEAE2"/>
+  <rect x="0" y="600" width="1200" height="200" fill="#DED9CE"/>
+  <g fill="#1B4D5C" opacity=".28">
+    <rect x="360" y="220" width="180" height="380"/>
+    <rect x="560" y="160" width="220" height="440"/>
+    <rect x="800" y="280" width="150" height="320"/>
+  </g>
+  <g fill="#FFFFFF" opacity=".55">
+    <rect x="390" y="250" width="40" height="40"/><rect x="450" y="250" width="40" height="40"/>
+    <rect x="390" y="320" width="40" height="40"/><rect x="450" y="320" width="40" height="40"/>
+    <rect x="600" y="200" width="45" height="45"/><rect x="670" y="200" width="45" height="45"/>
+    <rect x="600" y="280" width="45" height="45"/><rect x="670" y="280" width="45" height="45"/>
+  </g>
+  <g fill="#5C6370" font-family="'Noto Sans JP',sans-serif" text-anchor="middle">
+    <text x="600" y="430" font-size="46" font-weight="700">SAMPLE IMAGE</text>
+    <text x="600" y="480" font-size="26">会社・スタッフイメージ（差し替え用）</text>
+  </g>
+</svg>

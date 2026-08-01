@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ▼ 確認用：検索避け。本番公開時に必ず外す（納品チェックリスト最上段） -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <title>ホームページ・LP制作｜株式会社gen（沖縄・2007年創業）</title>
+  <meta name="description" content="沖縄の株式会社genが、集客につながるホームページ・LPを企画から制作・公開までワンストップで。公開前に実物を見て判断できる、わかりやすい料金。まずは無料相談を。">
+
+  <!-- OGP -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ホームページ・LP制作｜株式会社gen">
+  <meta property="og:description" content="企画から制作・公開まで。沖縄の地元企業が、実物を見て判断できるホームページ・LP制作をワンストップで対応します。">
+  <meta property="og:image" content="img/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- Google Fonts：Noto Serif JP（見出し）/ Noto Sans JP（本文） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ ヘッダー ============ -->
+  <header class="header" id="top">
+    <div class="header__inner">
+      <div class="header__actions">
+        <a class="btn btn--primary btn--sm" href="#contact">無料で相談する</a>
+        <a class="btn btn--ghost btn--sm" href="tel:098-911-8462">電話で相談する</a>
+      </div>
+      <a class="header__logo" href="#top">
+        <span class="header__logo-mark">g</span>
+        <span class="header__logo-text">株式会社gen</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. hero（フルブリード画像＋赤い波） ============ -->
+    <section class="sec sec-hero" id="hero">
+      <!-- 背景写真：横はページいっぱい。画像差し替えは img/hero.jpg を置き換えるだけ -->
+      <img class="sec-hero__bg" src="img/hero.jpg" width="1600" height="872" alt="株式会社genの制作チームがオフィスで打ち合わせ・作業する様子">
+      <div class="sec-hero__scrim" aria-hidden="true"></div>
+      <div class="sec-hero__inner">
+        <div class="sec-hero__copy">
+          <h1 class="sec-hero__title">成果につながる<br>ホームページ・LPを、<br>沖縄から。</h1>
+          <p class="sec-hero__lead">企画から制作・公開まで、株式会社genが一貫してご対応します。</p>
+          <div class="sec-hero__actions">
+            <a class="btn btn--primary btn--lg" href="#contact">無料で相談する</a>
+            <a class="btn btn--ghost btn--lg" href="tel:098-911-8462">電話で相談する</a>
+          </div>
+          <p class="sec-hero__note">ご相談・お見積りは無料です。しつこい営業は行いません。</p>
+        </div>
+      </div>
+      <!-- 下端の赤い波 -->
+      <svg class="sec-hero__wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,72 C240,120 480,116 720,88 C960,60 1200,8 1440,44 L1440,120 L0,120 Z"></path>
+      </svg>
+    </section>
+
+    <!-- ============ 2. problem（課題提起） ============ -->
+    <section class="sec sec-problem" id="problem">
+      <div class="container">
+        <p class="sec__eyebrow">Check</p>
+        <h2 class="sec__title">こんなことで、<br class="sp-only">お困りではありませんか？</h2>
+        <p class="sec__lead">ホームページやLPは、作った後の「集客」と「更新」で悩みがちなもの。ひとつでも当てはまれば、一度ご相談ください。</p>
+
+        <ul class="problem-list">
+          <li class="problem-card">
+            <span class="problem-card__no">01</span>
+            <h3 class="problem-card__title">ホームページが古く、問い合わせにつながっていない</h3>
+            <p class="problem-card__text">何年も前に作ったまま。今の会社の魅力が伝わらず、問い合わせにも結びついていない。</p>
+          </li>
+          <li class="problem-card">
+            <span class="problem-card__no">02</span>
+            <h3 class="problem-card__title">作りたいが、何から始めればいいか分からない</h3>
+            <p class="problem-card__text">ホームページやLPが必要なのは分かるが、進め方も費用感も分からず動けていない。</p>
+          </li>
+          <li class="problem-card">
+            <span class="problem-card__no">03</span>
+            <h3 class="problem-card__title">更新のたびに、費用と時間がかかる</h3>
+            <p class="problem-card__text">ちょっとした修正でも制作会社への依頼が必要で、そのたびに費用と待ち時間がかかる。</p>
+          </li>
+          <li class="problem-card">
+            <span class="problem-card__no">04</span>
+            <h3 class="problem-card__title">見積りが分かりにくく、相場も判断できない</h3>
+            <p class="problem-card__text">項目が多くて何にいくらかかるのか不透明。相場も分からず、頼んでいいか迷っている。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 3. solution（解決策・特長） ============ -->
+    <section class="sec sec-solution" id="solution">
+      <div class="container">
+        <p class="sec__eyebrow">Solution</p>
+        <h2 class="sec__title">株式会社genなら、<br class="sp-only">その悩みに応えられます。</h2>
+        <p class="sec__lead">私たちは、企画から制作・公開まで手を動かす当事者です。<span class="nowrap">だから、次の3つをお約束できます。</span></p>
+
+        <div class="feature-grid">
+          <div class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">◎</div>
+            <h3 class="feature-card__title">公開前に、実物で確かめられます</h3>
+            <p class="feature-card__text">紙のデザイン案だけで判断させません。実際に動くページをご覧いただき、納得してから公開します。</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">◷</div>
+            <h3 class="feature-card__title">企画から公開まで、窓口はひとつ</h3>
+            <p class="feature-card__text">ヒアリング・デザイン・制作・公開を当社が一貫して担当。複数の会社に分けて頼む必要はありません。</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">✓</div>
+            <h3 class="feature-card__title">更新しやすい、シンプルな納品</h3>
+            <p class="feature-card__text">余計な仕組みに頼らない軽い作り。表示が速く、あとから引き継いで更新するのもしやすい形でお渡しします。</p>
+          </div>
+        </div>
+
+        <figure class="solution-figure">
+          <img src="img/staff.jpg" width="1600" height="872" loading="lazy" alt="株式会社genの制作チームがオフィスで打ち合わせ・作業する様子">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ 4. reason（選ばれる理由）＋ CTA② ============ -->
+    <section class="sec sec-reason" id="reason">
+      <div class="container">
+        <p class="sec__eyebrow">Why gen</p>
+        <h2 class="sec__title">株式会社genが<br class="sp-only">選ばれる理由</h2>
+
+        <div class="stat-row">
+          <div class="stat">
+            <span class="stat__num">2007<span class="stat__unit">年</span></span>
+            <span class="stat__label">沖縄で創業</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">100<span class="stat__unit">サイト超</span></span>
+            <span class="stat__label">制作実績 <em>※サンプル</em></span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">最短2<span class="stat__unit">週間</span></span>
+            <span class="stat__label">公開まで <em>※サンプル</em></span>
+          </div>
+        </div>
+
+        <div class="reason-list">
+          <div class="reason-item">
+            <h3 class="reason-item__title">沖縄の地元企業として、2007年から</h3>
+            <p class="reason-item__text">沖縄に根ざし、地域のお客様と向き合ってきました。県外の会社にはない、地元ならではの距離感でご対応します。</p>
+          </div>
+          <div class="reason-item">
+            <h3 class="reason-item__title">企画・デザイン・制作を一気通貫で</h3>
+            <p class="reason-item__text">「作るだけ」で終わりません。何を伝え、どう問い合わせにつなげるかまで一緒に考えて形にします。</p>
+          </div>
+          <div class="reason-item">
+            <h3 class="reason-item__title">公開後の相談窓口も、ひとつ</h3>
+            <p class="reason-item__text">公開して終わりにしません。更新や改善のご相談も、最初から最後まで同じ窓口でお受けします。</p>
+          </div>
+        </div>
+
+        <div class="sec__cta">
+          <a class="btn btn--primary btn--lg" href="#contact">まずは無料で相談する</a>
+          <a class="btn btn--ghost btn--lg" href="tel:098-911-8462">電話で相談する</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. flow（制作の流れ） ============ -->
+    <section class="sec sec-flow" id="flow">
+      <div class="container">
+        <p class="sec__eyebrow">Flow</p>
+        <h2 class="sec__title">制作の流れ</h2>
+        <p class="sec__lead">ご相談から公開まで、4つのステップ。難しいことは当社がサポートします。</p>
+
+        <ol class="flow-list">
+          <li class="flow-step">
+            <span class="flow-step__no">STEP 1</span>
+            <h3 class="flow-step__title">お問い合わせ・ヒアリング</h3>
+            <p class="flow-step__text">電話またはフォームからご連絡ください。目的やイメージ、現在のお困りごとをお聞かせください。</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-step__no">STEP 2</span>
+            <h3 class="flow-step__title">お見積り・ご提案</h3>
+            <p class="flow-step__text">ご要望をふまえ、内容とお見積りをご提示します。ご不明な点はこの段階で何でもお尋ねください。</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-step__no">STEP 3</span>
+            <h3 class="flow-step__title">制作・実物でご確認</h3>
+            <p class="flow-step__text">実際に動くページを作り、公開前にご覧いただきます。ご要望に合わせて調整します。</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-step__no">STEP 4</span>
+            <h3 class="flow-step__title">公開・お引き渡し</h3>
+            <p class="flow-step__text">内容にご納得いただけたら公開。公開後の更新のご相談も承ります。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 6. works（実績・お客様の声：すべてダミー） ============ -->
+    <section class="sec sec-works" id="works">
+      <div class="container">
+        <p class="sec__eyebrow">Voice</p>
+        <h2 class="sec__title">お客様の声</h2>
+        <p class="sec__lead"><em class="dummy-note">※以下はサンプル掲載用のダミーです。</em></p>
+
+        <div class="voice-grid">
+          <figure class="voice-card">
+            <div class="voice-card__head">
+              <img src="img/ph-avatar.svg" width="56" height="56" loading="lazy" alt="">
+              <figcaption class="voice-card__meta">
+                <span class="voice-card__name">那覇市・飲食店 A様</span>
+                <span class="voice-card__tag">新規制作</span>
+              </figcaption>
+            </div>
+            <blockquote class="voice-card__text">「実物を見てから決められたので、安心して進められました。イメージ通りのページになって満足しています。」</blockquote>
+          </figure>
+          <figure class="voice-card">
+            <div class="voice-card__head">
+              <img src="img/ph-avatar.svg" width="56" height="56" loading="lazy" alt="">
+              <figcaption class="voice-card__meta">
+                <span class="voice-card__name">沖縄市・サロン B様</span>
+                <span class="voice-card__tag">リニューアル</span>
+              </figcaption>
+            </div>
+            <blockquote class="voice-card__text">「窓口がひとつで、やり取りがとても楽でした。古かったサイトが見違えて、お客様にも好評です。」</blockquote>
+          </figure>
+          <figure class="voice-card">
+            <div class="voice-card__head">
+              <img src="img/ph-avatar.svg" width="56" height="56" loading="lazy" alt="">
+              <figcaption class="voice-card__meta">
+                <span class="voice-card__name">浦添市・士業 C様</span>
+                <span class="voice-card__tag">LP制作</span>
+              </figcaption>
+            </div>
+            <blockquote class="voice-card__text">「問い合わせ用のLPをお願いしました。公開後に反応が増え、思い切って頼んで良かったです。」</blockquote>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. faq（よくある質問） ============ -->
+    <section class="sec sec-faq" id="faq">
+      <div class="container container--narrow">
+        <p class="sec__eyebrow">FAQ</p>
+        <h2 class="sec__title">よくあるご質問</h2>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-item__q" type="button" aria-expanded="false">
+              <span>相談したら、必ず頼まないといけませんか？</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__a"><p>いいえ。ご相談・お見積りは無料で、依頼を強制することは一切ありません。内容を聞いてから判断していただけます。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__q" type="button" aria-expanded="false">
+              <span>料金はどのくらいかかりますか？</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__a"><p>作るものの規模やご要望によって異なります。まずはご相談いただければ、内容に合わせたお見積りを分かりやすくご提示します。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__q" type="button" aria-expanded="false">
+              <span>どのくらいの期間でできますか？</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__a"><p>内容によりますが、LPなどは短い期間で公開まで進められます。ご希望の時期があればお伝えください。目安はご相談時にお答えします。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__q" type="button" aria-expanded="false">
+              <span>公開後の更新もお願いできますか？</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__a"><p>はい。公開して終わりではなく、更新や改善のご相談も同じ窓口でお受けします。お気軽にご相談ください。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__q" type="button" aria-expanded="false">
+              <span>写真や文章がなくても作れますか？</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__a"><p>はい。素材が揃っていない場合も、何をどう準備すればよいかからご一緒に進めます。まずは今ある状態でご相談ください。</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. contact（問い合わせ：電話＋フォーム） ============ -->
+    <section class="sec sec-contact" id="contact">
+      <!-- 上端の白い波（赤ブロックの入り口） -->
+      <svg class="sec-contact__wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,48 C240,8 480,8 720,36 C960,64 1200,112 1440,64 L1440,0 L0,0 Z"></path>
+      </svg>
+      <div class="container container--narrow">
+        <p class="sec__eyebrow sec__eyebrow--ink">Contact</p>
+        <h2 class="sec__title sec__title--ink">まずは、無料でご相談・お見積りを。</h2>
+
+        <div class="contact-tel">
+          <span class="contact-tel__label">お電話でのご相談はこちら</span>
+          <a class="contact-tel__num" href="tel:098-911-8462">098-911-8462</a>
+          <span class="contact-tel__hours">ご相談・お見積りは無料。しつこい営業はいたしません。</span>
+        </div>
+
+        <div class="contact-card">
+          <p class="contact-card__head">無料相談・お見積り</p>
+          <!-- 送信＝GASへ直POST（Sheet保存＋通知）。制御は js/main.js、設定は js/lead-config.js。 -->
+          <form class="contact-form" id="assessForm" novalidate>
+            <!-- ハニーポット：人間には見えない。ボットが埋めたら送信を破棄する -->
+            <div class="hp" aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">
+              <label for="company">会社名（入力しないでください）</label>
+              <input type="text" id="company" name="company" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="field" id="f-name">
+              <label for="name">お名前<span class="req">必須</span></label>
+              <input type="text" id="name" name="name" autocomplete="name" placeholder="例）沖縄 太郎">
+              <p class="field__err">お名前を入力してください。</p>
+            </div>
+            <div class="field" id="f-tel">
+              <label for="tel">電話番号<span class="req">必須</span></label>
+              <input type="tel" id="tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="例）09012345678">
+              <p class="field__err">電話番号を正しく入力してください。</p>
+            </div>
+            <div class="field" id="f-email">
+              <label for="email">メールアドレス</label>
+              <input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="例）taro@example.com（任意）">
+              <p class="field__err">メールアドレスの形式をご確認ください。</p>
+            </div>
+            <div class="field" id="f-message">
+              <label for="message">ご相談内容<span class="req">必須</span></label>
+              <textarea id="message" name="message" placeholder="制作したいもの（ホームページ／LP）や現在のお困りごと、ご予算感、ご質問などをご記入ください。"></textarea>
+              <p class="field__err">ご相談内容をご入力ください。</p>
+            </div>
+            <div class="field" id="f-agree">
+              <div class="agree">
+                <input type="checkbox" id="agree" name="agree">
+                <label for="agree">個人情報の取り扱いに同意します（<a href="#privacy">内容を確認</a>）</label>
+              </div>
+              <p class="field__err">個人情報の取り扱いへの同意が必要です。</p>
+            </div>
+            <button type="submit" class="btn btn--primary btn--lg btn--block">この内容で送信する</button>
+            <p class="contact-form__note">ご入力内容はそのまま当社へ送信されます。ご相談・お見積りは無料です。</p>
+          </form>
+        </div>
+
+        <!-- 個人情報の取り扱い（フォームがあるため必須） -->
+        <div class="privacy" id="privacy">
+          <h3 class="privacy__title">個人情報の取り扱いについて</h3>
+          <p class="privacy__text">ご入力いただいた個人情報は、ご相談・お問い合わせへの回答およびご連絡の目的にのみ利用し、ご本人の同意なく第三者へ提供することはありません。</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ フッター ============ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__logo">株式会社gen</p>
+      <p class="footer__info">沖縄・2007年創業　｜　ホームページ・LP制作<br>TEL <a href="tel:098-911-8462">098-911-8462</a></p>
+      <p class="footer__copy">&copy; 株式会社gen　※本ページは参考・サンプル（ダミー）です。</p>
+    </div>
+  </footer>
+
+  <!-- ============ SP追従バー（電話） ============ -->
+  <div class="sticky-bar" id="stickyBar">
+    <a class="sticky-bar__tel" href="tel:098-911-8462">
+      <span class="sticky-bar__ico" aria-hidden="true">☎</span>電話で相談
+    </a>
+    <a class="sticky-bar__cta" href="#contact">無料で相談</a>
+  </div>
+
+  <script src="js/lead-config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

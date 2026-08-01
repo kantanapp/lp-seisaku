@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="株式会社gen 軍用地買取">
+  <rect width="1200" height="630" fill="#FBFAF7"/>
+  <rect x="0" y="0" width="14" height="630" fill="#1B4D5C"/>
+  <g font-family="'Noto Serif JP',serif" fill="#1C1F26">
+    <text x="90" y="270" font-size="76" font-weight="700">軍用地の直接買取</text>
+    <text x="90" y="360" font-size="40" font-weight="500" fill="#1B4D5C">仲介ではなく、沖縄の地元企業が直接お預かりします</text>
+  </g>
+  <g font-family="'Noto Sans JP',sans-serif" fill="#5C6370">
+    <text x="90" y="470" font-size="30">株式会社gen ｜ 沖縄・2007年創業</text>
+    <text x="90" y="520" font-size="30">TEL 098-911-8462</text>
+  </g>
+  <text x="90" y="590" font-family="'Noto Sans JP',sans-serif" font-size="20" fill="#B0A99B">※これはサンプル（ダミー）LPのOGP画像です</text>
+</svg>

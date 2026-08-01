@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="軍用地イメージ（サンプル画像）">
+  <rect width="1200" height="800" fill="#EDEAE2"/>
+  <rect x="0" y="520" width="1200" height="280" fill="#DED9CE"/>
+  <path d="M0 560 L260 470 L520 540 L780 460 L1040 530 L1200 480 L1200 800 L0 800 Z" fill="#CFC9BB"/>
+  <circle cx="980" cy="180" r="90" fill="#E7E2D6"/>
+  <g fill="#1B4D5C" opacity=".35">
+    <rect x="150" y="360" width="70" height="160"/>
+    <rect x="240" y="320" width="70" height="200"/>
+    <rect x="330" y="390" width="70" height="130"/>
+  </g>
+  <g fill="#5C6370" font-family="'Noto Sans JP',sans-serif" text-anchor="middle">
+    <text x="600" y="410" font-size="46" font-weight="700">SAMPLE IMAGE</text>
+    <text x="600" y="460" font-size="26">軍用地・現場イメージ（差し替え用）</text>
+  </g>
+</svg>
