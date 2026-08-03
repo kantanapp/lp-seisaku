@@ -114,6 +114,7 @@
         .then(function (data) {
           if (data && data.ok) {
             showDone();
+            if (typeof gtag === 'function') gtag('event', 'generate_lead');
           } else {
             showError((data && data.error) || 'unknown');
           }
