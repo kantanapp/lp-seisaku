@@ -355,6 +355,8 @@
               </div>
               <p class="field__err">個人情報の取り扱いへの同意が必要です。</p>
             </div>
+            <!-- CAPTCHA(Cloudflare Turnstile)。サイトキー未設定の間は非表示のまま。js/main.js が描画する -->
+            <div id="cf-turnstile" style="margin:0 0 1rem"></div>
             <button type="submit" class="btn btn--primary btn--lg btn--block">この内容で送信する</button>
             <p class="contact-form__note">ご入力内容はそのまま当社へ送信されます。ご相談・お見積りは無料です。</p>
           </form>

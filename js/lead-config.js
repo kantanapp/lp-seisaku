@@ -1,18 +1,23 @@
 /* =========================================================
    lead-config.js ― 案件別設定（量産時はこのファイルだけ差し替える）
    ---------------------------------------------------------
-   ・LEAD_ENDPOINT … GAS ウェブアプリの /exec URL（デプロイ後に貼る）
-   ・SHARED_TOKEN  … GAS 側 CONFIG.SHARED_TOKEN と“完全一致”させる合言葉
-   ・CASE_ID       … この案件の識別子（スプレッドシートの案件ID列に入る）
+   ★★このファイルは GitHub Pages で全世界に公開される。秘密は絶対に書かないこと。★★
+     公開されても無害な値だけを置く（endpoint / CASE_ID / CAPTCHA サイトキー=公開鍵）。
+     通知先メール・シークレット・READ_TOKEN はここに書かない（GAS 側 Script Properties へ）。
 
-   ★LEAD_ENDPOINT が空の間は、フォームは mailto に自動フォールバックする
-     （GAS 未デプロイでも問い合わせが死なないための安全網。デプロイ後にURLを入れると
-      自動で GAS 送信へ切替わる）。
+   ・LEAD_ENDPOINT   … GAS ウェブアプリ（フォーム用デプロイ）の /exec URL
+   ・SHARED_TOKEN    … 書込用の合言葉。公開される前提の“ただの入口フィルタ”。
+                       本当の防御は GAS 側の CAPTCHA/ハニーポット/レート制限が担う。
+   ・CASE_ID         … この案件の識別子（スプレッドシートの案件ID列に入る）
+   ・CAPTCHA_SITEKEY … Cloudflare Turnstile のサイトキー（公開鍵）。空の間は CAPTCHA 無効。
+                       ここにキーを入れ、かつ GAS 側 Script Properties に CAPTCHA_SECRET を
+                       登録すると、CAPTCHA が自動で有効化される。
+   ・TEL             … 送信エラー時に画面へ案内する電話番号
    ========================================================= */
 window.LEAD_CONFIG = {
-  LEAD_ENDPOINT: "https://script.google.com/macros/s/AKfycbyKhS_31alSbAHC2DPemL-9eJXuuDHMl8TSH6jlnPHSueLlbzTxEwOySgOC08l9M4XU/exec",
-  SHARED_TOKEN:  "hvvF24HC8uZpnJkWKmDN-AQeHUitZ_Fa", // GAS の CONFIG.SHARED_TOKEN と一致（設定済み）
-  CASE_ID:       "lpseisaku",
-  MAILTO_TO:     "gen@okigen.com", // フォールバック用（LEAD_ENDPOINT 未設定時）
-  TEL:           "098-911-8462",   // エラー時に案内する電話番号
+  LEAD_ENDPOINT:   "https://script.google.com/macros/s/AKfycbxhHjkO9ymkVDgEJK-cwTDJCj8KmcypLq80gQcXmLSJ002ILS3kzuLHQcwdp_C7VseZ/exec",
+  SHARED_TOKEN:    "hvvF24HC8uZpnJkWKmDN-AQeHUitZ_Fa", // GAS の CONFIG.SHARED_TOKEN と一致
+  CASE_ID:         "lpseisaku",
+  CAPTCHA_SITEKEY: "", // ← Cloudflare Turnstile のサイトキーを貼ると CAPTCHA が有効化（空=無効）
+  TEL:             "098-911-8462",   // エラー時に案内する電話番号
 };

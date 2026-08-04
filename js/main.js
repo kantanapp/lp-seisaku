@@ -8,6 +8,9 @@
 (function () {
   'use strict';
 
+  // タイムトラップ用：ページ表示時刻。GAS 側で「速すぎ(<3秒)／古すぎ(>30分)」を弾く材料
+  var PAGE_TS = Date.now();
+
   /* ---------- 1. SP追従バー：FVを過ぎたら表示 ---------- */
   var bar = document.getElementById('stickyBar');
   var hero = document.getElementById('hero');
@@ -52,6 +55,23 @@
     var submitBtn = form.querySelector('button[type="submit"]');
     var submitLabel = submitBtn ? submitBtn.textContent : '';
 
+    // ---- CAPTCHA(Cloudflare Turnstile) 初期化 ----
+    // サイトキー未設定(空)の間は何もしない。lead-config.js に CAPTCHA_SITEKEY を入れた瞬間に自動で有効化。
+    var turnstileWidgetId = null;
+    (function initCaptcha() {
+      if (!CFG.CAPTCHA_SITEKEY) return;
+      window.__onTurnstileLoad = function () {
+        var el = document.getElementById('cf-turnstile');
+        if (el && window.turnstile) {
+          turnstileWidgetId = window.turnstile.render(el, { sitekey: CFG.CAPTCHA_SITEKEY });
+        }
+      };
+      var s = document.createElement('script');
+      s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?onload=__onTurnstileLoad&render=explicit';
+      s.async = true; s.defer = true;
+      document.head.appendChild(s);
+    })();
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
 
@@ -80,11 +100,21 @@
         return;
       }
 
-      // LEAD_ENDPOINT 未設定なら mailto フォールバック（GAS 未デプロイ時の安全網）
+      // GAS 未設定時は個人メールを晒さない。mailto フォールバックは廃止し、失敗を握りつぶさずエラー表示する
       if (!CFG.LEAD_ENDPOINT) {
-        console.warn('[lead] LEAD_ENDPOINT が未設定のため mailto にフォールバックします。');
-        sendByMailto(name, tel, email, message);
+        showError('config');
         return;
+      }
+
+      // CAPTCHA が有効（サイトキー設定済み）なら、確認完了トークンの取得を必須にする
+      var captchaToken = '';
+      if (CFG.CAPTCHA_SITEKEY) {
+        captchaToken = (window.turnstile && turnstileWidgetId !== null)
+          ? window.turnstile.getResponse(turnstileWidgetId) : '';
+        if (!captchaToken) {
+          showError('captcha');
+          return;
+        }
       }
 
       setSubmitting(true);
@@ -93,6 +123,8 @@
         token: CFG.SHARED_TOKEN || '',
         type: 'lead',
         hp: hp,
+        ts: PAGE_TS,
+        captcha_token: captchaToken,
         lead: {
           name: name,
           tel: tel,
@@ -144,39 +176,28 @@
 
     function showError(code) {
       setSubmitting(false);
+      // CAPTCHA は使い捨て。エラー時はリセットして再挑戦できるようにする
+      if (window.turnstile && turnstileWidgetId !== null) {
+        try { window.turnstile.reset(turnstileWidgetId); } catch (e) {}
+      }
       var existing = form.querySelector('.contact-form__error');
       if (existing) existing.remove();
+      var msg;
+      if (code === 'captcha') {
+        msg = '「私はロボットではありません」の確認を完了してから送信してください。';
+      } else if (code === 'config') {
+        msg = '現在、フォームを一時的にご利用いただけません。<br>' +
+              'お手数ですが <a href="tel:' + TEL + '">' + TEL + '</a> までお電話ください。';
+      } else {
+        msg = '送信に失敗しました。通信環境をご確認のうえ、もう一度お試しください。<br>' +
+              '解決しない場合は <a href="tel:' + TEL + '">' + TEL + '</a> までお電話ください。';
+      }
       var box = document.createElement('p');
       box.className = 'contact-form__error';
       box.setAttribute('role', 'alert');
       box.style.cssText = 'margin:.75rem 0 0;padding:.75rem 1rem;border-radius:8px;background:#FBE9E7;color:#B0342A;font-size:.9rem;line-height:1.6';
-      box.innerHTML =
-        '送信に失敗しました。通信環境をご確認のうえ、もう一度お試しください。<br>' +
-        '解決しない場合は <a href="tel:' + TEL + '">' + TEL + '</a> までお電話ください。';
+      box.innerHTML = msg;
       if (submitBtn) submitBtn.insertAdjacentElement('afterend', box);
-    }
-
-    function sendByMailto(name, tel, email, message) {
-      var subject = '【HP・LP制作 無料相談・お問い合わせ】' + name + ' 様';
-      var body =
-        'お名前：' + name + '\n' +
-        '電話番号：' + tel + '\n' +
-        'メール：' + (email || '（未記入）') + '\n' +
-        '\n--- ご相談内容 ---\n' + message + '\n\n' +
-        '※株式会社gen ホームページ・LP制作ページのお問い合わせフォームから作成されました。';
-      window.location.href =
-        'mailto:' + (CFG.MAILTO_TO || 'gen@okigen.com') +
-        '?subject=' + encodeURIComponent(subject) +
-        '&body=' + encodeURIComponent(body);
-      var card = form.closest('.contact-card');
-      if (card) {
-        card.innerHTML =
-          '<div class="contact-done">' +
-          '<p class="contact-done__title">メールソフトを起動しました</p>' +
-          '<p class="contact-done__text">表示された内容をご確認のうえ、そのまま送信してください。<br>' +
-          '起動しない場合は、お手数ですが <a href="tel:' + TEL + '">' + TEL + '</a> までお電話ください。</p>' +
-          '</div>';
-      }
     }
   }
 })();
