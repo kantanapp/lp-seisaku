@@ -18,6 +18,6 @@ window.LEAD_CONFIG = {
   LEAD_ENDPOINT:   "https://script.google.com/macros/s/AKfycbxhHjkO9ymkVDgEJK-cwTDJCj8KmcypLq80gQcXmLSJ002ILS3kzuLHQcwdp_C7VseZ/exec",
   SHARED_TOKEN:    "hvvF24HC8uZpnJkWKmDN-AQeHUitZ_Fa", // GAS の CONFIG.SHARED_TOKEN と一致
   CASE_ID:         "lpseisaku",
-  CAPTCHA_SITEKEY: "", // ← Cloudflare Turnstile のサイトキーを貼ると CAPTCHA が有効化（空=無効）
+  CAPTCHA_SITEKEY: "0x4AAAAAAEF6AUXuRUngrNPU", // Cloudflare Turnstile サイトキー（公開鍵）。GAS側 CAPTCHA_SECRET と揃うと点火
   TEL:             "098-911-8462",   // エラー時に案内する電話番号
 };
